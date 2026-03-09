@@ -1,0 +1,83 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-color:#f4f6f8;
+    text-align:center;
+}
+
+header{
+    background-color:#1f2937;
+    color:white;
+    padding:20px;
+    font-size:24px;
+}
+
+nav{
+    background-color:#e5e7eb;
+    padding:10px;
+}
+
+nav a{
+    margin:10px;
+    text-decoration:none;
+    color:#111827;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+section{
+    max-width:900px;
+    margin:30px auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.Head1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.HTitle{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.list{
+    text-align:left;
+    max-width:400px;
+    margin:auto;
+}
+
+.thumbnail{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.video-img{
+    width:220px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.video-img:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+.channel-img{
+    width:400px;
+    margin:30px;
+    border-radius:10px;
+}
+
+.fan {
+    text-align: left;
+    margin:55px;
+}

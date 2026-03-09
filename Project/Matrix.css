@@ -1,0 +1,34 @@
+@font-face {
+    font-family: 'matrix';
+    src: url('matrix.ttf') format('truetype');
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-image: url("c59ad2bd4ad2fbacd04017debc679ddb.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #36ba01;
+    font-family: 'matrix', monospace;
+    font-size: 60px;
+    text-shadow: 1px 1px 10px #00ff2b;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        font-size: 30px;
+    }
+}
